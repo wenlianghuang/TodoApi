@@ -1,0 +1,34 @@
+@TodoApi_HostAddress = http://localhost:5020
+
+### Register
+POST {{TodoApi_HostAddress}}/api/register
+Content-Type: application/json
+
+{
+  "username": "newuser",
+  "password": "secret123"
+}
+
+###
+
+### Reset password
+POST {{TodoApi_HostAddress}}/api/reset-password
+Content-Type: application/json
+
+{
+  "username": "matt",
+  "password": "newpassword123"
+}
+
+###
+
+### Login
+POST {{TodoApi_HostAddress}}/api/login
+Content-Type: application/json
+
+{
+  "username": "matt",
+  "password": "wenliang"
+}
+
+###

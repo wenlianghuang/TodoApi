@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+backend/bin/
+backend/obj/
+backend/appsettings.Development.json
+
+# Legacy folders (remove if still on disk)
+todo-web/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
